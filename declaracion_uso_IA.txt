@@ -1,0 +1,32 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: [Nombre, Apellidos]
+de Vicente Monteserín, Martín
+Baixauli Gómez, Hugo
+López Ponce, Iván
+
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): (ej. ChatGPT, GitHub Copilot) 
+
+Se ha usado ChatGPT.
+
+
+- Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
+  planteamiento de la solución, generación de código...) 
+  
+Planteamiento de dudas sobre el problema, sobre cómo implementar el input al
+código, y ayuda con la implementación de las estructuras.
+
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
