@@ -114,7 +114,7 @@ private:
             stringstream datos(botones);
             string boton;
             while(datos >> boton) {
-                // Todos los botones parten del mismo valor. El resultado de uno no se pasa al siguiente
+                // Todos los botones empiezan con el mismo valor. El resultado de uno no se pasa al siguiente
                 T nuevo = pulsar(n->elem, boton);
                 // Buscamos el sitio del resultado desde la raíz, aunque lo hayamos obtenido en otro nodo
                 root = insert(root, nuevo, paso + 1);
