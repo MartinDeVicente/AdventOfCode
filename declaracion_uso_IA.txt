@@ -23,18 +23,41 @@ Se ha usado ChatGPT y Claude.
 - Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
   planteamiento de la solución, generación de código...) 
 
-La inteligencia artifical se ha usado en diferentes ocasiones, por ejemplo. En primer lugar hemos hecho prompts de cómo aplicar las estructuras de datos a los diferentes problemas del advent of code, para saber qué problemas eran los más apropiados para resolver y saber qué tipo de técnica teniamos que usar para poder resolverlo. Después usabamos los códigos que ya habíamos hecho en las prácticas y cambiabamos algunas cosas para aplicarlo al problema y añadiamos nuevos métodos para poder resolver el problema. Sin embargo, los nuevos métodos podían tener errores que no sabíamos cómo arreglar por lo que usabamos la IA para poder resolver los errores que surgían, o para plantear métodos que no sabiamos como abordar, para poder recibir una explicación de cómo se podía abordar y luego programarlo nosotros. Por otro lado, también se ha usado para poder implementar el input al main, no teniamos claro cómo hacer que el código leyerá el input.txt, por lo que nos explicó la manera de implementarlo en nuestro código. Las partes de código corregidas que nos iba dando la IA iban siendo reescritas por nosotros para entenderlo todo y asegurar un estilo de programación homogéneo. Después fue todo comprobado por nuestros inputs para asegurarnos de que iba bien y sin errores.
+La inteligencia artifical se ha usado en diferentes ocasiones, por ejemplo. En primer lugar hemos
+hecho prompts de cómo aplicar las estructuras de datos a los diferentes problemas del advent of
+code, para saber qué problemas eran los más apropiados para resolver y saber qué tipo de técnica
+teniamos que usar para poder resolverlo. Después usabamos los códigos que ya habíamos hecho en las
+prácticas y cambiabamos algunas cosas para aplicarlo al problema y añadiamos nuevos métodos para
+poder resolver el problema. Sin embargo, los nuevos métodos podían tener errores que no sabíamos
+cómo arreglar por lo que usabamos la IA para poder resolver los errores que surgían, o para plantear
+métodos que no sabiamos como abordar, para poder recibir una explicación de cómo se podía abordar y
+luego programarlo nosotros. Por otro lado, también se ha usado para poder implementar el input al
+main, no teniamos claro cómo hacer que el código leyerá el input.txt, por lo que nos explicó la
+manera de implementarlo en nuestro código. Las partes de código corregidas que nos iba dando la IA
+iban siendo reescritas por nosotros para entenderlo todo y asegurar un estilo de programación
+homogéneo. Después fue todo comprobado por nuestros inputs para asegurarnos de que iba bien y sin
+errores.
 
 Algunos ejemplos de los prompts que hemos usado son:
-- quiero que leas bien todos los enunciados del advent of code q te he pasado y me digas cuales son los mejores problemas para aplicar arboles, grafos o tablas hash. ten en cuenta tambien las estructuras q hemos hecho en practicas y la dificultad de implementarlas
+- quiero que leas bien todos los enunciados del advent of code q te he pasado y me digas cuales son
+  los mejores problemas para aplicar arboles, grafos o tablas hash. ten en cuenta tambien las
+estructuras q hemos hecho en practicas y la dificultad de implementarlas
 
-- para el dia 1 hemos pensado en usar una tabla hash para guardar los ids y las veces q aparece cada uno, pero como podemos hacer para quedarnos con los 3 q mas se repiten sin tener q ordenar toda la tabla? no me des la solución, únicamente cómo plantearlo
+- para el dia 1 hemos pensado en usar una tabla hash para guardar los ids y las veces q aparece cada
+  uno, pero como podemos hacer para quedarnos con los 3 q mas se repiten sin tener q ordenar toda la
+tabla? no me des la solución, únicamente cómo plantearlo
 
-- te paso el codigo del dia 1, al compilarlo me da estos errores y no entiendo porq si estoy utilizando los mismos metodos q hemos hecho en practicas. dime donde esta el error y q tendria q cambiar
+- te paso el codigo del dia 1, al compilarlo me da estos errores y no entiendo porq si estoy
+  utilizando los mismos metodos q hemos hecho en practicas. dime donde esta el error y q tendria q
+cambiar
 
-- te paso el input del dia 6, como podemos hacer para leerlo directamente desde el main teniendo en cuenta q los numeros estan separados por guiones y comas y q cada luz puede tener una cantidad diferente de vecinos? explicamelo de manera sencilla
+- te paso el input del dia 6, como podemos hacer para leerlo directamente desde el main teniendo en
+  cuenta q los numeros estan separados por guiones y comas y q cada luz puede tener una cantidad
+diferente de vecinos? explicamelo de manera sencilla
 
-- he implementado el metodo rehash para cuando la tabla hash supera el factor de carga pero ahora el programa compila y me da un resultado incorrecto. puedes revisar el metodo y explicarme q estoy haciendo mal sin cambiar el resto del codigo?
+- he implementado el metodo rehash para cuando la tabla hash supera el factor de carga pero ahora el
+  programa compila y me da un resultado incorrecto. puedes revisar el metodo y explicarme q estoy
+haciendo mal sin cambiar el resto del codigo?
 
 
 Declaración (marca la casilla)
