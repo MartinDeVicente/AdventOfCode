@@ -218,7 +218,7 @@ int main() {
         int id, vecino;
         char separador;
         datos >> id;
-         // hora leemos cada separador y el vecino que le sigue
+         // Ahora leemos cada separador y el vecino que le sigue
         while(datos >> separador >> vecino) {
             // El primer ID se mantiene para todos los vecinos de esta línea
             red.insertarArista(id, vecino);
