@@ -150,13 +150,9 @@ private:
     // Si varios IDs caen en la misma cubeta, los guardamos en una lista para solucionar las colisiones
     ListLinked<TableEntry<T>>* table;
 
-    // Sumamos los códigos de los caracteres del ID y dividimos entre max. El resto de la división nos da la cubeta
+    // El menor número de colisiones lo tenemos pasando el ID directamente a un int y cogiendo el resto de la división con el max
     int hash(string key) {
-        int suma = 0;
-        for(int i = 0; i < key.size(); i++) {
-            suma += key[i];
-        }
-        return suma % max;
+        return stoi(key) % max;
     }
 
     // Creamos una tabla más grande en caso de que nos quedemos sin espacio y pasamos a ella los IDs con sus frecuencias
@@ -253,7 +249,7 @@ int main() {
         return 1;
     }
 
-    // El 11 es el número inicial de cubetas ya que es número primo. La tabla irá creciendo si hace falta
+    // El 11 es el número inicial de cubetas ya que es número primo. La tabla irá creciendo con el rehash
     HashTable<int> frecuencia(11);
     string id;
 
